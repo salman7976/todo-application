@@ -269,3 +269,79 @@ footer {
   font-size: 12px;
   padding: 15px;
 }
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 25px 15px;
+  }
+
+  .header {
+    gap: 20px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-group {
+    width: 100%;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+
+  .tasks-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .filter-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-box {
+    width: 100%;
+  }
+
+  .add-task-section,
+  .tasks-section {
+    padding: 18px 14px;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .task-details {
+    min-width: 0;
+  }
+
+  .task-meta {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .task-actions {
+    margin-left: 27px;
+    width: 100%;
+  }
+}
